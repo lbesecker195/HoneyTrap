@@ -5,3 +5,8 @@ ExUnit tests for the `McpRegistry` context, the code behind server storage, sear
 - `rate_limiter_test.exs` exercises `RateLimiter.hit/3`'s per-key request budget and its retry-after response once the limit is hit.
 
 These tests guard the logic that drives search, listings, and submission on the live site, and the background job that mirrors servers from the official MCP Registry. But this directory itself is test code only: it runs under `mix test` in CI and locally, and is never executed in or deployed to production, so it has no direct effect on the live site.
+
+## See it live
+
+- [browse MCP servers](https://ai.mcpharbor.dev/servers): every listing
+- [Context7 MCP server](https://ai.mcpharbor.dev/servers/io.github.upstash/context7): one listing, as visitors see it

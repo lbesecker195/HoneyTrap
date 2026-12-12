@@ -5,3 +5,8 @@ This directory holds shell script overlays that Elixir's `mix release` copies in
 - `seed` — exec `McpRegistry.Release.seed`, running seed data for a freshly deployed release.
 
 These are deploy-time plumbing: they run during the release build and the start/migrate/seed steps of a deploy, not as request-time application code. No single page or endpoint on the live site is tied to this directory, so it has no direct, page-level effect on the site and needs no link.
+
+## See it live
+
+- [all MCP servers](https://ai.mcpharbor.dev/servers): every listing
+- [MCP server search API](https://ai.mcpharbor.dev/api/v0/servers): the same listings as JSON

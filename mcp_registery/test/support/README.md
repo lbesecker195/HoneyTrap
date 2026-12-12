@@ -7,3 +7,8 @@ Shared ExUnit scaffolding used by the test suite, not by the running application
 - `fixtures/registry_fixtures.ex` — `McpRegistry.RegistryFixtures`, generating valid, uniquely-named sample MCP server attributes (name, transport, package info, tools, etc.) and a `server_fixture/1` helper that inserts one via `McpRegistry.Registry.create_server/2`.
 
 None of this code ships to production or runs against the live site; it only exercises the registry, controllers, and LiveViews locally via `mix test`, so regressions are caught before a change reaches ai.mcpharbor.dev.
+
+## See it live
+
+- [MCP Registry](https://ai.mcpharbor.dev/): the registry itself
+- [Filesystem MCP server](https://ai.mcpharbor.dev/servers/io.github.modelcontextprotocol/server-filesystem): one listing, as visitors see it

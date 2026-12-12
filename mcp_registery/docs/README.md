@@ -6,3 +6,8 @@ Draft outreach copy for promoting the registry on third-party platforms, kept he
 - `show-hn.md` — a title, URL, and first-comment draft for a Hacker News "Show HN" submission announcing the site, meant to be posted only after an end-to-end launch check.
 
 Neither file is rendered, served, or read by the application. They are unpublished drafts aimed at GitHub Discussions and Hacker News, not site content, so this directory has no direct effect on any page of the live site.
+
+## See it live
+
+- [search MCP servers](https://ai.mcpharbor.dev/): the registry itself
+- [submit an MCP server](https://ai.mcpharbor.dev/submit): the form for adding one
