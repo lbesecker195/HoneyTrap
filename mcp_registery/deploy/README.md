@@ -3,3 +3,8 @@ This directory holds the deployment tooling for the production host, not applica
 Pushes to `main` deploy through CI automatically; these scripts exist for first-time host setup, manual redeploys, and config changes.
 
 No file here renders or drives the content of any single page, so no page link is forced here: this is infrastructure that keeps the whole site running rather than code behind a specific route.
+
+## See it live
+
+- [Model Context Protocol registry](https://ai.mcpharbor.dev/): the registry itself
+- [llms.txt](https://ai.mcpharbor.dev/llms.txt): how an agent uses the registry
